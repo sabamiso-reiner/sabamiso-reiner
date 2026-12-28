@@ -4,9 +4,9 @@
 研究や日々の作業で困ったことを、ツールを作って解決するのが好きです。
 
 ## Skills
-- **Languages**: C++, C, Python, Java, Go, TypeScript / JavaScript
+- **Languages**: C/C++, Python, Java, Go, JavaScript / TypeScript
 - **Tools**: Docker, Git / GitHub, PowerShell
-- **Documents**: LaTeX, Typst, Markdown
+- **Documents**: LaTeX, Markdown, typst
 - **Web**: HTML / CSS, Next.js, React, Node.js (Express), Tailwind CSS
 - **Data / AI**: SQLite, MySQL, Gemini API（RAG・Function Calling）
 
