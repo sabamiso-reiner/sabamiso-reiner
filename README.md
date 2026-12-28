@@ -4,7 +4,7 @@
 研究や日々の作業で困ったことを、ツールを作って解決するのが好きです。
 
 ## Skills
-- **Languages**: C, Python, Java, Go, C++, TypeScript / JavaScript
+- **Languages**: C++, C, Python, Java, Go, TypeScript / JavaScript
 - **Tools**: Docker, Git / GitHub, PowerShell
 - **Documents**: LaTeX, Typst, Markdown
 - **Web**: HTML / CSS, Next.js, React, Node.js (Express), Tailwind CSS
