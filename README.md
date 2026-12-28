@@ -6,7 +6,7 @@
 ## Skills
 - **Languages**: C/C++, Python, Java, Go, JavaScript / TypeScript
 - **Tools**: Docker, Git / GitHub, PowerShell
-- **Documents**: LaTeX, Markdown, typst
+- **Documents**: LaTeX, Markdown, Typst
 - **Web**: HTML / CSS, Next.js, React, Node.js (Express), Tailwind CSS
 - **Data / AI**: SQLite, MySQL, Gemini API（RAG・Function Calling）
 
